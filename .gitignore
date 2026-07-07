@@ -1,0 +1,37 @@
+# YOLO model files (large binary files, downloaded separately)
+*.pt
+
+# Output directory (generated videos and CSVs)
+output/
+
+# Video files (large media files)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.m4v
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+.venv
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

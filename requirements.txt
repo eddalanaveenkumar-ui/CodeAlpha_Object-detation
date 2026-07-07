@@ -1,0 +1,14 @@
+# Traffic Object Detection - Dependencies
+# Core ML & CV
+ultralytics>=8.3.0           # YOLOv8 - object detection framework
+opencv-python>=4.10.0        # Video/image processing
+torch>=2.4.0                 # PyTorch backend
+torchvision>=0.19.0          # PyTorch vision utilities
+
+# Utilities
+numpy>=1.26.0                # Numerical operations
+tqdm>=4.66.0                 # Progress bars
+Pillow>=10.0.0               # Image processing
+
+# Optional: for better speed on compatible hardware
+# onnxruntime-gpu>=1.18.0    # ONNX runtime with CUDA (Windows)
